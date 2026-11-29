@@ -324,6 +324,6 @@ what is the refund policy?
 - Schedules use UTC timestamps. The `query-schedules` tool uses `::date` casting to avoid timezone mismatch issues when filtering by date.
 - Indian city aliases are supported: `bengaluru` → Bangalore, `bombay` → Mumbai, `hyd` → Hyderabad, etc.
 
-## Codelab
+## Codelab Try this in Java here⬇️
 
 [https://codelabs.developers.google.com/cymbal-bus-agent-mcp-toolbox-java](https://codelabs.developers.google.com/cymbal-bus-agent-mcp-toolbox-java)
